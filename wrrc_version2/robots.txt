@@ -1,0 +1,68 @@
+# All crawlers are disallowed to crawl files in the "includes" directory, such
+# as .css, .js, but Google needs them for rendering, so Googlebot is allowed
+# to crawl them.
+
+# https://developers.google.com/webmasters/control-crawl-index/docs/robots_txt?hl=en
+# allow all crawlers
+user-agent: *
+
+
+disallow: /img/
+disallow: /css/
+disallow: /js/
+disallow: /config/
+disallow: /awesome-font/
+disallow: /plugin-pix/
+
+
+# search
+disallow: /?*Query=
+disallow: /?Query=
+disallow: /?*query=
+disallow: /?query=
+
+# country page tabs
+#disallow: /*?tab=*
+#disallow: /?tab=*
+
+#disallow: /?ref=*
+#disallow: /*?ref=*
+#disallow: /?review-page*
+#disallow: /*?review-page*
+
+#disallow: /*?gclid=*
+#disallow: /?gclid=*
+
+
+
+
+
+disallow: /cgi-bin/
+disallow: /en/
+
+# sitemap - Supported by Google, Ask, Bing, Yahoo; defined on sitemaps.org
+sitemap: https://www.wellnessrepublic.org/sitemap.xml
+
+
+
+
+user-agent: *
+user-agent: rogerbot
+user-agent: Googlebot
+user-agent: Googlebot-Image
+user-agent: Googlebot-Video
+user-agent: Googlebot-News
+user-agent: Bingbot
+user-agent: MSNBot
+user-agent: MSNBot-Media
+user-agent: BingPreview
+user-agent: Slurp
+user-agent: DuckDuckBot
+user-agent: Baiduspider
+user-agent: Baiduspider-mobile
+user-agent: YandexBot
+user-agent: facebot
+user-agent: Teoma
+user-agent: AOLBuild
+user-agent: NaverBot
+user-agent: AppleBot

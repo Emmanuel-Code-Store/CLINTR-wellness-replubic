@@ -1,0 +1,649 @@
+@font-face {
+    font-family: body-font;
+    src: url(fonts/FiraSans-Book.otf);
+}
+
+@font-face {
+    font-family: title-font;
+    src: url(fonts/FiraSans-SemiBold.otf);
+}
+
+body{
+	margin:0px;
+	padding:0px;
+	font-family:body-font;
+}
+.body-div{
+	width:100%;
+	height:643px;
+	background:#2A166F;
+}
+
+a{
+	text-decoration: none;
+	color:red;
+}
+
+
+/*header-div*/
+header{
+	width:100%;
+	background:linear-gradient(45deg,rgba(225,225,225.9) 65%,transparent 0),
+	linear-gradient(45deg,#2A166F 50%,rgba(225,225,225.5) 90%);
+	height:110px;
+	position:fixed;
+	z-index:100;
+	font-family:title-font;
+}
+
+
+header  .header-div-in-left{
+	width:70%;
+	height:110px;
+	float:left;
+}
+.body_title{
+	display:none;
+}
+.h1_heading{
+	margin:0px;
+	padding:0px;
+	color:#2A166F;
+	line-height:100px; 
+	font-size:30px;
+}
+header .header-div-in-left .header-logo-margin-top{
+	margin-top:20px;
+}
+
+ header  .header-div-in-right{
+	width:30%;
+	height:110px;
+	float:right;
+	text-align:center;
+background:r
+}
+
+header .header-div-in-right .div-in{
+	height:45px;
+	min-width:200px;
+	margin-top:35px;
+	display:inline-block;
+	vertical-align:top;
+	padding:0px 10px;
+}
+
+header  .header-div-in-right ul{
+	margin:0px;
+	padding:0px;
+	display:inline-block;
+	vertical-align: top;
+	height:110px;
+}
+ header  .header-div-in-right ul li{
+	margin-top:30px;
+	list-style:none;
+	line-height:50px;
+	padding:0px 15px 0px 15px;
+	color:#fff;
+	background:#2A166F;
+	border-radius:5px;
+	cursor:pointer;
+	transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+
+}
+
+header  .header-div-in-right ul li:hover{
+	background:#FFF601;
+	color:#2A166F;
+}
+
+
+
+
+
+	@media all and (max-width:690px){
+	
+header  .header-div-in-left{
+	width:60%;
+}
+
+
+ .h1_heading{
+	font-size:25px;
+}
+
+ header  .header-div-in-right{
+	width:40%;
+	
+
+}
+
+	}
+		
+
+		@media all and (max-width:660px){
+
+				
+ header  .header-div-in-left{
+	width:80%;
+}
+
+ .h1_heading{
+	font-size:20px;
+}
+
+ header  .header-div-in-right{
+	width:20%;
+	
+
+}
+		
+
+	}
+		
+
+			
+
+	@media all and (max-width:495px){
+		 header  .header-div-in-left {
+			width:40%;
+			
+		}
+							
+.body_title{
+	
+	display:block;
+}	
+		
+		 header  .header-div-in-right{
+			width:50%;
+		}
+
+		header  .header-div-in-right ul li{
+			color:#5D3435;
+			background:#fff;
+		
+		}
+		.h1_heading{
+			display:none;		
+		}
+		
+
+			}
+
+				
+		
+			/*body-div*/
+
+			 .slide-div{
+				min-width:100%;
+				height:400px;
+				background:#fff;
+				padding-top:110px;
+			}
+			
+			 .brown-div{
+				width:100%;
+				height:150px;
+				margin:auto;
+				margin-top:-150px ;
+				position:relative;
+				z-index:200;
+				background:#2A166F;
+							}
+			  .panel-div{
+				width:80%;
+				min-height:150px;
+				margin:auto;
+				margin-top:-225px ;
+				border-radius:5px;
+				position:relative;
+				z-index:200;
+				color:#2A166F;
+				background:#fff;
+			}
+			
+			 .panel-div .left-div{
+				width:170px;
+				border-right: 1px #0092DF solid;
+				float:left;
+				padding:20px 0px;
+			}
+			
+			
+			 header .header-div-in-left img, .panel-div .left-div img{
+				width:110px;
+				height:110px;
+				padding:0px 30px;
+				float:left;
+			}
+			
+			 .panel-div .right-div{
+				width:calc(100% - 171px);
+				font-size:18px;
+				background:#fff;
+				float:right;
+				border-radius:5px;
+			}
+			.right_div_in{
+				width:100%;
+				padding:50px 0px;
+				text-align: center;
+			}
+			
+			 .panel-div .right-div p{
+				font-size:30px;
+				margin:0px;
+				line-height:35px;
+				padding:0px 0px 0px 30px;
+				float:left;
+			}
+			
+			
+			
+			 .panel-div .right-div button{
+				padding:20px 10px 20px 20px;
+				margin:auto;
+				margin-right:20px;
+				background:#0092DF;
+				color:#fff;
+				border:none;
+				cursor:pointer; 
+				font-size:20px;
+				border-radius:5px;
+				float:right;
+			}
+			
+			
+			 .panel-div .right-div button #arrow{
+				padding:0px 18px;
+			}
+			@media all and (max-width:880px){
+				 .panel-div .right-div button{
+				display:none;
+				}
+
+				 .panel-div .right-div p{
+					font-size:25px;
+				}
+				
+			}
+
+			@media all and (max-width:640px){
+				.panel-div{
+					width:90%;
+				}	
+				 .panel-div .left-div{
+					display:none;
+				}
+				.panel-div .right-div {
+					width:80%;
+					float:none;
+					margin:auto;
+				}
+				
+				 .panel-div .right-div p{
+					font-size:20px;
+					width:100%;
+					float:none;
+					text-align: center;
+					padding:0px;
+				}
+				
+			}
+	
+
+			 .login-div {
+				width:100%;			
+				height:100%;
+				min-height:643px;
+				background: url(../images/coops9.jpeg) top center no-repeat;
+				background-size: cover;	
+				overflow: hidden;
+				position:absolute;
+			}                                                                                                                                                         
+			 
+			
+			.body-div .login-div .login-content{
+				width: 500px;
+				min-height:400px;
+				margin:0px auto;
+				margin-top:65px;
+				text-align:center;
+				background:#fff;
+				color:#0092DF;
+				border:3px solid #2A166F;
+			}
+			
+			#resetpassword2{
+				margin-top:-50px;
+			 }
+			 .body-div .login-div .login-content .login-content-div-in{
+				border-bottom:3px dotted #2A166F;
+			}
+			.body-div .login-div .login-content .login-content-div-in .title-top-div{
+				text-align: center;
+				margin-left:5%;
+			}
+			
+			.body-div .login-div .login-content .login-content-div-in .title-top-div .title_img_div{
+				width:100px;
+				height:100px;
+				display:inline-block;
+				vertical-align: top;
+			}
+			.body-div .login-div .login-content .login-content-div-in .title-top-div .title_img_div img{
+			width:100%;
+			height:100%;
+		}	
+		.body-div .login-div .login-content .login-content-div-in .title-top-div .title_text_div{
+			width:calc(100% - 110px);
+			display:inline-block;
+			vertical-align: top;
+			height:100px;
+		}
+		.center_text_div{
+			float:left;
+			line-height:20px;
+			margin-left:10%;
+		}
+		.body-div .login-div .login-content .login-content-div-in .bottom_div{
+			margin-top:10px;
+		}
+			.margin-left-div{
+				width:450px;
+				text-align:left;
+				padding-left:15px;
+			}
+			
+			.font-size-id{
+				font-size:15px;
+			}
+			.font-size-id strong{
+				cursor:pointer;
+			}
+			
+				.login-div .login-content #login-page-title{
+					padding-top:2%;
+					text-align:left;
+				}
+				
+				.login-div  .login-content p span{
+					 cursor:pointer;
+					color:red;
+				}
+				
+				
+				.login-div  .login-content .textbox{
+					min-width:85%;
+					height:50px;
+					margin-bottom:3%;
+					background:rgba(225, 225, 225, .5);
+					outline:none;
+					border:none;
+					border-radius:5px;
+					border-bottom:3px #2A166F solid;
+					margin-top:10px;
+				}
+				
+				.login-div  .login-content .textbox:hover{
+					box-shadow: 2px 2px 2px 2px #FFF601;
+				}
+				
+				.body-div .login-div  .alert_page{
+					width:50%;
+					height:400px;
+					background:rgba(0, 0, 0, .5);
+					color:#0092DF;
+					border-radius:18px;
+					margin:140px auto;
+					text-align:center;
+					}
+					
+					.body-div .login-div  .alert_page img{
+					width: 100px;
+					height:100px;
+					border-radius:100%;
+					margin:7% 10%;
+				}
+
+				.login-div .login-content .button-class, .login-div .alert_page .button-class{
+					font-size:18px;
+					height: 50px;
+					min-width: 85%;
+					color:#fff;	
+					background:#0092DF;
+					border:none;
+					border-radius: 5px;
+					cursor:pointer;
+					padding:10px 30px;
+					text-align: center;
+					margin-bottom: 10px;
+				}
+				
+				 .login-div .alert_page .reset_succes{
+					background:rgba(0,146,223, .6);
+				}
+				
+				.login-div  .login-content .button-class:hover{
+					background:rgba(114,121, 129, 0.6);
+					color:#0092DF;
+				}
+				
+				.login-div .alert_page .button-class:hover{
+					border:#fff 2px solid;
+					background:rgba(114,121, 129, 0.6);
+					color:#fff;
+				}
+				
+				.textbox{
+					font-size:18px;
+					padding:20px;
+				}
+
+				.body-div .login-div #resetpassword1{
+					display:none;
+				}
+
+				 #notify-resetpassword2{
+					margin-top:20px;
+					line-height:20px;
+					padding-left:10px;
+				}
+				.reset-div{
+					width:85%;
+					min-height:50px;
+					background:rgba(46,204,113,.2);
+					border:rgba(46,204,113, .9) 1px solid;
+					margin:auto;
+					margin-bottom: 10px;
+				}
+
+
+				.login-div-btn{
+					width:85%;
+					height:50px;
+					background:rgba(0,146, 223, .2);
+					border:rgba(204,46, 85, .9) 1px solid;
+					margin:15px auto;padding:5px;
+				}
+
+
+				label{
+					float:left;
+					margin-left:9%;
+				}
+
+				label span{
+					color:red;
+				}
+			
+				@media all and (max-width:1300px){
+					.body-div .login-div  .alert_page{
+						height:350px;
+						transition:all 0.2s ease-in 0.2s;
+					-moz-transition:all 0.2s ease-in 0.2s;
+					-webkit-transition:all 0.2s ease-in 0.2s;
+					-ms-transition:all 0.2s ease-in 0.2s;
+					-o-transition:all 0.2s ease-in 0.2s;
+					}
+					
+					.body-div .login-div  .alert_page h1{
+						font-size:23px;
+						transition:all 0.2s ease-in 0.2s;
+					-moz-transition:all 0.2s ease-in 0.2s;
+					-webkit-transition:all 0.2s ease-in 0.2s;
+					-ms-transition:all 0.2s ease-in 0.2s;
+					-o-transition:all 0.2s ease-in 0.2s;
+					}
+					
+				}
+
+				@media all and (max-width:900px){
+					.body-div .login-div  .alert_page{
+						width:90%;
+						transition:all 0.2s ease-in 0.2s;
+					-moz-transition:all 0.2s ease-in 0.2s;
+					-webkit-transition:all 0.2s ease-in 0.2s;
+					-ms-transition:all 0.2s ease-in 0.2s;
+					-o-transition:all 0.2s ease-in 0.2s;
+					}
+					
+					.login-div .alert_page .button-class{
+						font-size:18px;
+						height: 50px;
+						min-width: 50%;
+					}
+						
+
+					.body-div .login-div  .alert_page h1{
+						font-size:20px;
+						transition:all 0.2s ease-in 0.2s;
+					-moz-transition:all 0.2s ease-in 0.2s;
+					-webkit-transition:all 0.2s ease-in 0.2s;
+					-ms-transition:all 0.2s ease-in 0.2s;
+					-o-transition:all 0.2s ease-in 0.2s;
+					}
+					
+				}				
+
+				
+@media all and (max-width:600px){
+	.body-div .login-div  .alert_page{
+		width:80%;
+		height:350px;
+		font-size:15px;
+		transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+	}
+	
+	.body-div .login-div  .alert_page h1{
+		font-size:16px;
+		transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+	}
+	
+}
+
+@media all and (max-width:550px){
+
+	.body-div .login-div .login-content{
+
+		width: 420px;
+	}
+	.reset-div p{
+		margin-top:20px;
+		font-size:13px ;
+	}
+
+	.body-div .login-div  .alert_page h1{
+		font-size:13px;
+		transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+	}
+	
+}
+
+
+
+@media all and (max-width:460px){
+
+	.body-div .login-div .login-content{
+
+		width: 390px;
+	}
+	
+	.font-size-id{
+		font-size:12px;
+	}
+
+}
+
+@media all and (max-width:430px){
+
+	.body-div .login-div .login-content{
+
+		width: 350px;
+	}
+	.reset-div p{
+		margin-top:20px;
+		font-size:11px ;
+	}
+
+	.font-size-id{
+		font-size:12px;
+	}
+
+}
+
+
+@media all and (max-width:400px){
+	.body-div .login-div  .alert_page{
+		width:80%;
+		height:320px;
+		font-size:10px;
+		transition:all 0.2s ease-in 0.2s;
+	-moz-transition:all 0.2s ease-in 0.2s;
+	-webkit-transition:all 0.2s ease-in 0.2s;
+	-ms-transition:all 0.2s ease-in 0.2s;
+	-o-transition:all 0.2s ease-in 0.2s;
+	}
+	
+}
+
+@media all and (max-width:390px){
+
+	.body-div .login-div .login-content{
+
+		width: 300px;
+	}
+	
+	.center_text_div h1{
+		font-size:28px;
+	}
+	.center_text_div p{
+		font-size:13px;
+	}
+
+	.font-size-id{
+		font-size:10px;
+	}
+
+}
+
+
+
